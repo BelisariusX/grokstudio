@@ -13,7 +13,7 @@ Study folder on the PC: `E:\AI\GrokStudio\`
 | `E:\AI\GrokStudio\brand\gpurender.py`, `gradeshader.py`, `tpl_check.py` | GPU render path (d3d11va + libplacebo + AMF) and template check | Not in the snapshot; add |
 | `E:\AI\GrokStudio\brand\STYLE_GUIDE.md`, `LESSONS.md` | Latest style and lessons | Replace `docs/` copies if newer |
 | `E:\AI\GrokStudio\remotion_rd\proj\src\`, `package.json`, `remotion.config.ts` | Latest Remotion template | Do not add `node_modules`, `output`, `work`, `.npm-cache`, `.tmp` or `public\stock` |
-| `E:\AI\GrokStudio\remotion_rd\output\` | Rendered Remotion variants (`variant_a_3d_cinema.mp4`, `variant_b_hybrid_cinema.mp4`) if they exist | **Do not commit video.** Upload a short reviewed excerpt as a GitHub Release or an unlisted YouTube video and link it. Not verified that these files exist |
+| `E:\AI\GrokStudio\remotion_rd\output\` | Full Remotion variants (`variant_a_3d_cinema.mp4`, `variant_b_hybrid_cinema.mp4`) | **Do not commit the full 3-minute masters.** Short reviewed excerpts already live in `samples/`. Add further excerpts only after a review |
 | `E:\AI\GrokStudio\remotion_rd\qc\` | QC contact sheets (stills) | Small JPGs are fine in `docs/img/` |
 | `E:\AI\GrokStudio\codex_prompts\` (`write_script.ps1`, `01…06 *.md`, `STYLE_GUIDE.md`, `EVAL.md`, `RUBRIC.txt`, `eval.py`, `FEWSHOT.md`) | The script chain and its evaluator | Remove any reference text copied from other people's scripts; keep only your own few-shot examples |
 | `E:\AI\GrokStudio\comfyui\` workflow JSON files, `run_wan.py`, `queue*.ps1`, `upscale.ps1`, `start_srv.ps1` | Local generation setup | JSON and scripts only. No models, no checkpoints |
@@ -31,7 +31,7 @@ Study folder on the PC: `E:\AI\GrokStudio\`
 - Model weights, voices and checkpoints (`models\`, `comfyui\ComfyUI\models\`, `hf\`, `*.safetensors`, `*.gguf`, `*.onnx`).
 - Virtual environments (`venv`, `venv_brand`, `venv_sage`, `venv_depthflow`) and caches (`cache\`, `_cache\`).
 - Binaries in `tools\` (ffmpeg, llama.cpp, Libre Hardware Monitor, Real-ESRGAN).
-- Rendered video and audio (`pilots\`, `nintendo_pilot\`, `cartoon_kodak\`, `*.mp4`, `*.wav`).
+- Rendered video and audio (`pilots\`, `nintendo_pilot\`, `cartoon_kodak\`, `*.mp4`, `*.wav`), except the short reviewed excerpts already in `samples/`.
 - Private Google Drive links, review pages with private share links, screenshots of accounts.
 - Stock clips, film clips, trailers, posters or any file whose licence you cannot show.
 - Personal documents, addresses, phone numbers, bank or payment details, and anything about other people.

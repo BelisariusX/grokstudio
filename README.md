@@ -7,6 +7,24 @@ GrokStudio turns a company-history topic into a 20–25 minute English documenta
 > **Honest status (6 December 2026): in development. No episode has been published and the YouTube channel does not exist yet.**
 > What exists is a working pipeline, several internal pilots (a 25.5-minute company-history film, a 3-minute Nintendo test and short cartoon tests), measured benchmarks, a Remotion motion-graphics prototype and a written rulebook. This repository is the first public cut of that work. The sections below say which parts are measured, which are prototypes and which are plans.
 
+## Samples
+
+Two 59-second excerpts from a 3-minute Remotion prototype, *ENRON: THE CROOKED E*. Both share the same script and voiceover (Kokoro `am_michael`) and differ only in the visual engine.
+
+**This is a draft prototype, not a published episode.** On-screen figures come from the script and have not been fact-checked.
+
+### Hybrid cinema
+
+[![Poster for the hybrid cinema sample](samples/grokstudio_sample_enron.png)](https://github.com/BelisariusX/grokstudio/blob/main/samples/grokstudio_sample_enron.mp4)
+
+Stock footage plus motion graphics, 59 s, 1080p. Cold open, title, Chapter I The Pipeline, and Chapter II The Idea.
+
+### 3D cinema
+
+[![Poster for the 3D cinema sample](samples/grokstudio_sample_enron_3d.png)](https://github.com/BelisariusX/grokstudio/blob/main/samples/grokstudio_sample_enron_3d.mp4)
+
+Procedural 3D, no stock footage, 59 s, 1080p. The same four scenes and the same voiceover as the hybrid clip.
+
 ## What is in this repo
 
 | Path | What it is | Status |
@@ -17,6 +35,7 @@ GrokStudio turns a company-history topic into a 20–25 minute English documenta
 | `docs/STYLE_GUIDE.md` | "Night Market" visual and audio style | real |
 | `docs/LESSONS.md` | Rules learned from review rounds; most are enforced in code | real |
 | `pipeline/` | Branded assembly template, pre-build rules check and post-build QC | snapshot, see note |
+| `samples/` | Two 59 s Enron prototype clips (hybrid and 3D) with poster frames | draft, not a published episode |
 | `remotion/` | Remotion 4 + three.js R&D project (two 3-minute style variants) | prototype |
 | `prompts/` | Blind-judge rubric, generation and research brief examples | real, sanitised |
 | `assets/` | Colour-grade LUT used for the house look | real |
@@ -83,7 +102,7 @@ Other fixes recorded there: a flash frame before cuts (cuts were reading frames 
 
 ## Roadmap
 
-1. **Now:** publish this repo and a short, clearly labelled work-in-progress sample.
+1. **Now:** this repo and two clearly labelled 59-second work-in-progress samples (see [Samples](#samples)).
 2. **Next:** fact-check and produce the first full episode (current candidate: Harley-Davidson 1981–1987; a research pack with licensed archive stills has been started).
 3. Finish the stock-versus-generation experiment (variants A–F on one pilot chapter) and lock the mix in the rulebook.
 4. Create the YouTube channel; label AI use on upload and credit Grok where the terms require it.

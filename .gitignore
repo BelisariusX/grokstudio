@@ -35,6 +35,7 @@ pilot_kodak/
 cartoon_kodak/
 experiments/**/*.mp4
 *.mp4
+!samples/*.mp4
 *.mov
 *.mkv
 *.wav
