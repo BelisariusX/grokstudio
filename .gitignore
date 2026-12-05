@@ -1,0 +1,65 @@
+# secrets and credentials: never commit
+keys/
+.env
+.env.*
+*.pem
+*.key
+*.token
+*.secret
+*.env
+pexels.env
+.config/
+.codex/
+**/Hermes/
+
+# models and weights
+models/
+*.safetensors
+*.gguf
+*.onnx
+*.pth
+*.pt
+*.ckpt
+*.bin
+hf/
+_cache/
+cache/
+
+# generated media and outputs
+output/
+outputs/
+work/
+pilots/
+nintendo_pilot/
+pilot_kodak/
+cartoon_kodak/
+experiments/**/*.mp4
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+public/stock/
+public/fonts/
+
+# environments and dependencies
+venv/
+venv_*/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.npm-cache/
+.tmp/
+
+# binaries and tools
+tools/
+*.exe
+*.dll
+
+# logs and OS junk
+logs/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,55 @@
+{
+ "title": "ENRON: THE CROOKED E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "scenes": [
+  {
+   "id": "cold",
+   "text": "December second, two thousand one. Houston, Texas. Inside a glass tower on Smith Street, America's seventh largest company is about to admit it was never what it claimed to be. By nightfall, it will file the largest bankruptcy in American history."
+  },
+  {
+   "id": "title",
+   "text": "This is the story of Enron. A company that sold energy, then sold the future, and finally sold a story so good that Wall Street bought every word."
+  },
+  {
+   "id": "origin",
+   "text": "It began in nineteen eighty-five, with a merger of two pipeline companies. Kenneth Lay took control of thirty-seven thousand miles of pipe, and a mountain of debt."
+  },
+  {
+   "id": "idea",
+   "text": "Then came Jeffrey Skilling, with a radical idea: trade natural gas like a financial product. In nineteen ninety-two, regulators let Enron book future deals as profit, today. It was called mark-to-market."
+  },
+  {
+   "id": "rise",
+   "text": "The numbers exploded. Revenue climbed from thirteen billion dollars in nineteen ninety-six, to over one hundred billion in two thousand. Fortune called Enron America's most innovative company, six years running."
+  },
+  {
+   "id": "stock",
+   "text": "In August two thousand, the stock hit ninety dollars and seventy-five cents. Enron was worth about seventy billion dollars, and its executives watched the price like a heartbeat."
+  },
+  {
+   "id": "trading",
+   "text": "Enron traded everything. Electricity. Broadband capacity. Even the weather. And during the California energy crisis, its traders gamed the grid, while blackouts rolled across the state."
+  },
+  {
+   "id": "memo",
+   "text": "In August two thousand one, Skilling resigned, after just six months as C E O. The next day, Sherron Watkins wrote to Ken Lay: I am incredibly nervous that we will implode in a wave of accounting scandals."
+  },
+  {
+   "id": "machine",
+   "text": "She was right. Finance chief Andrew Fastow had built a hidden machine of off-the-books partnerships. L J M. Chewco. The Raptors. They hid billions in debt, and turned losses into earnings."
+  },
+  {
+   "id": "collapse",
+   "text": "In October, Enron reported a six hundred and eighteen million dollar loss. Then it restated nearly five years of profits. The stock fell below one dollar. On December second, Enron filed for bankruptcy."
+  },
+  {
+   "id": "aftermath",
+   "text": "Twenty thousand people lost their jobs, and many lost their retirement savings. Arthur Andersen, one of the big five auditors, collapsed after shredding documents. Skilling got twenty-four years. Ken Lay died before sentencing."
+  },
+  {
+   "id": "epilogue",
+   "text": "Congress answered with the Sarbanes-Oxley Act. New rules. New signatures. But the lesson of Enron was never about energy. It was about what happens when the story matters more than the truth."
+  }
+ ]
+}
